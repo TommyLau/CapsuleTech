@@ -1,0 +1,1 @@
+import{i as e,r as t}from"./locale.CvDWedUj.js";var n=null;try{n=localStorage.getItem(t)}catch{}var r=e(n,navigator.languages?.length?navigator.languages:[navigator.language]);location.replace(`./${r}/${location.search}${location.hash}`);

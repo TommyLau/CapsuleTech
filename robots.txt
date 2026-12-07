@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://capsuletech.cn/sitemap.xml
